@@ -41,7 +41,7 @@ This is a simple GUI (Graphical User Interface) made with Python and PySide6 tha
 #### 1. Clone the repo locally
 
 ```bash
-git clone https://github.com/black-purple-jr/python-notepad
+git clone https://github.com/the-founding-scout/notepad.git
 ```
 
 #### 2. Create a virtual environement
@@ -52,13 +52,13 @@ python -m venv .venv
 
 #### 3. Activate the virtual environement you created
 
-##### * Linux / MacOS
+##### Linux / MacOS
 
 ```bash
 .source .venv/bin/activate
 ```
 
-##### * Windows
+##### Windows
 
 ```bash
 ./.venv/scripts/activate
@@ -66,11 +66,11 @@ python -m venv .venv
 
 #### 4. Select the interpreter for python from your virtual environement
 
-##### * Windows / Linux
+##### Windows / Linux
 
 Ctrl + Shift + p
 
-##### * MacOS
+##### MacOS
 
 Cmd + Shift + p
 

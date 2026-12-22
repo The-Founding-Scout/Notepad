@@ -10,8 +10,7 @@ from PySide6.QtWidgets import (
     QTextEdit,
     QLabel,
     QMessageBox,
-    QFontDialog,
-    QInputDialog,
+    QFontDialog
 )
 
 class MainWindow(QMainWindow):
