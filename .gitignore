@@ -4,3 +4,4 @@
 /icons
 /.venv
 *.dmg
+.DS_Store
