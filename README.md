@@ -13,7 +13,7 @@ This is a simple GUI (Graphical User Interface) made with Python and PySide6 tha
 * Toggling the status bar.
 * Adjusting the screen size.
 * Switching fonts.
-* Keyboard shortcuts.
+* Basic Keyboard shortcuts.
 
 ## Download
 
